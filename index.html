@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boyi, The Degree</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav>
+    <div class="nav-brand">Boyi, The Degree</div>
+    <ul class="nav-links">
+      <li><a href="#" onclick="showPage('home')">Home</a></li>
+      <li><a href="#" onclick="showPage('blog')">Blog</a></li>
+      <li><a href="#" onclick="showPage('about')">About</a></li>
+      <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HOME PAGE ── -->
+  <div id="home" class="page">
+    <div class="hero">
+      <h1>Boyi, The Degree</h1>
+      <p>An IT student's honest diary — projects, lessons, and the chaos in between.</p>
+      <button onclick="showPage('blog')">Read the Blog</button>
+    </div>
+
+    <div class="featured">
+      <h2>Latest Posts</h2>
+      <div id="homePosts" class="posts-grid">
+        <!-- Filled by JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ── BLOG PAGE ── -->
+  <div id="blog" class="page hidden">
+    <h2 class="page-title">All Posts</h2>
+    <div id="allPosts" class="posts-grid">
+      <!-- Filled by JavaScript -->
+    </div>
+  </div>
+
+  <!-- ── SINGLE POST VIEW ── -->
+  <div id="post" class="page hidden">
+    <button class="back-btn" onclick="showPage('blog')">← Back to Blog</button>
+    <div id="postContent">
+      <!-- Filled by JavaScript -->
+    </div>
+  </div>
+
+  <!-- ── ABOUT PAGE ── -->
+  <div id="about" class="page hidden">
+    <div class="about-box">
+      <div class="about-avatar">M</div>
+      <h2>Hey, I'm Maureen 👋</h2>
+      <p>I'm a Bachelor of Information Technology student at the University of Eldoret, Kenya.</p>
+      <p>This blog is where I write about what I'm learning, building, and experiencing as a student in tech. From HTML projects to internship adventures — it's all here, unfiltered.</p>
+      <p>When I'm not studying, I'm probably debugging something that should have worked 😅.</p>
+      <div class="about-tags">
+        <span>HTML & CSS</span>
+        <span>JavaScript</span>
+        <span>Networking</span>
+        <span>Linux</span>
+        <span>Kenya 🇰🇪</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── CONTACT PAGE ── -->
+  <div id="contact" class="page hidden">
+    <div class="contact-box">
+      <h2>Say Hello 👋</h2>
+      <p>Have a question, suggestion, or just want to connect? Fill in the form below.</p>
+
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="contactName" placeholder="e.g. John Doe" />
+      </div>
+      <div class="form-group">
+        <label>Your Email</label>
+        <input type="email" id="contactEmail" placeholder="e.g. john@email.com" />
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea id="contactMessage" rows="5" placeholder="Write your message here..."></textarea>
+      </div>
+      <button onclick="submitContact()">Send Message</button>
+      <p id="contactFeedback" class="hidden feedback-msg">✅ Message received! Thank you.</p>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <p>© 2025 Boyi, The Degree ·</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
